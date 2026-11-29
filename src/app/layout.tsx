@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import "@fontsource/playfair-display/latin-400.css";
+import "@fontsource/playfair-display/latin-400-italic.css";
+import "@fontsource/playfair-display/latin-600.css";
+import "@fontsource/space-grotesk/latin-500.css";
+import "@fontsource/space-grotesk/latin-600.css";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SITE } from "@/data/site";
 
-// Fonts load via CSS font stacks (see globals.css) to keep the build
-// self-contained and fast. Swap in next/font/google later if desired.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: SITE.title,

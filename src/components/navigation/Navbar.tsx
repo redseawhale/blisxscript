@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, useScroll, useSpring } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Logo } from "@/components/ui/Logo";
 import { cn, EASE } from "@/lib/utils";
 
 const LINKS = [
@@ -44,9 +45,8 @@ export function Navbar() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <nav aria-label="Primary" className={cn("flex items-center justify-between rounded-2xl border px-4 transition-all duration-500 sm:px-6", scrolled ? "border-lineDark bg-obsidian/85 py-2.5 backdrop-blur-xl" : "border-transparent bg-transparent py-3")}>
-            <Link href="#home" className="flex items-baseline gap-2 text-ivory" aria-label="BlisxScript home">
-              <span className="font-serif text-xl tracking-tight">BlisxScript</span>
-              <span className="hidden font-mono text-[10px] tracking-[0.25em] text-silver sm:inline">®</span>
+            <Link href="#home" className="inline-flex shrink-0 items-center" aria-label="BlisxScript home">
+              <Logo className="h-6 sm:h-7 md:h-8" />
             </Link>
             <ul className="hidden items-center gap-1 lg:flex">
               {LINKS.map((l) => (
@@ -75,7 +75,7 @@ export function Navbar() {
         {open && (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }} className="fixed inset-0 z-[60] flex flex-col bg-obsidian/98 backdrop-blur-2xl lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
             <div className="flex items-center justify-between px-6 py-5">
-              <span className="font-serif text-xl text-ivory">BlisxScript</span>
+              <Logo className="h-7" />
               <button onClick={() => setOpen(false)} aria-label="Close menu" className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-lineDark text-ivory"><X className="h-5 w-5" aria-hidden /></button>
             </div>
             <nav aria-label="Mobile" className="flex flex-1 flex-col justify-center px-8">
