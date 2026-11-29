@@ -15,8 +15,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 sm:px-10">
         <p className="text-center font-serif text-[11vw] leading-none tracking-tight text-ivory sm:text-6xl lg:text-8xl">THANK YOU<br />FOR VISITING.</p>
         <div className="mt-16 flex flex-col items-center justify-between gap-8 border-t border-lineDark pt-10 sm:flex-row">
-          <Link href="#home" aria-label="BlisxScript home" className="inline-flex items-center">
-            <Logo className="h-7 sm:h-8" />
+          <Link href="#home" aria-label="BlisxScript home" className="inline-flex shrink-0 items-center">
+            <Logo className="h-9 sm:h-10" />
           </Link>
           <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-silver">
             {["About", "Expertise", "Projects", "Services", "Contact"].map((l) => (

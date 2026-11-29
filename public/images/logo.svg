@@ -2,7 +2,7 @@
      viewBox="0 0 900 180"
      width="900" height="180">
   <defs>
-    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="silver" gradientUnits="userSpaceOnUse" x1="205" y1="32" x2="695" y2="130">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#9299a3"/>
     </linearGradient>
@@ -13,7 +13,8 @@
         font-family="Arial, Helvetica, sans-serif"
         font-size="112"
         font-weight="600"
-        letter-spacing="-5">
+        letter-spacing="-5px"
+        style="font-family: Arial, Helvetica, sans-serif; font-size: 112px; font-weight: 600; letter-spacing: -5px;">
     <tspan fill="#ffffff">blis</tspan><tspan fill="url(#silver)">xscript</tspan>
   </text>
 </svg>
