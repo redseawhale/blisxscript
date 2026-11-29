@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { Send, Loader2, CheckCircle2, AlertCircle, Mail, Instagram } from "lucide-react";
+import { Send, Loader2, CheckCircle2, AlertCircle, Mail, Instagram, Linkedin } from "lucide-react";
 import { TikTokIcon, WhatsAppIcon } from "@/components/ui/SocialIcons";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
@@ -62,7 +62,8 @@ export function ContactSection() {
               <div className="mt-8 flex items-center gap-3">
                 <a href={SITE.socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram — @blisxscript" className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-lineDark text-silver transition hover:border-stone hover:text-ivory"><Instagram className="h-4 w-4" aria-hidden /></a>
                 <a href={SITE.socials.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok — @blisxscript" className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-lineDark text-silver transition hover:border-stone hover:text-ivory"><TikTokIcon className="h-4 w-4" /></a>
-                <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-silver">@blisxscript everywhere</span>
+                <a href={SITE.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-lineDark text-silver transition hover:border-stone hover:text-ivory"><Linkedin className="h-4 w-4" aria-hidden /></a>
+                <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-silver">@blisxscript on socials</span>
               </div>
               <p className="mt-6 font-mono text-[10px] tracking-[0.25em] uppercase text-silver">Response within 48 hours</p>
             </Reveal>

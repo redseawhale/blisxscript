@@ -12,12 +12,11 @@ export const SITE = {
   // Base64-encoded WhatsApp digits so the number never appears in plain
   // text on the page or in static HTML attributes.
   whatsappEncoded: "MjM0ODE0MDg5MTc5MA==",
-  // Every social handle is @blisxscript
   socials: {
     instagram: "https://instagram.com/blisxscript",
     tiktok: "https://www.tiktok.com/@blisxscript",
     github: "https://github.com/blisxscript",
-    linkedin: "https://www.linkedin.com/in/blisxscript",
+    linkedin: "https://www.linkedin.com/in/olamide-olatunde-98a200453",
     twitter: "https://x.com/blisxscript",
   },
 } as const;

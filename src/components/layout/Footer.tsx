@@ -25,7 +25,7 @@ export function Footer() {
             <a href={SITE.socials.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok — @blisxscript" className={iconCls}><TikTokIcon className="h-4 w-4" /></a>
             <button type="button" onClick={openWhatsApp} aria-label="Message on WhatsApp" className={iconCls}><WhatsAppIcon className="h-4 w-4" /></button>
             <a href={SITE.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub — @blisxscript" className={iconCls}><Github className="h-4 w-4" aria-hidden /></a>
-            <a href={SITE.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn — @blisxscript" className={iconCls}><Linkedin className="h-4 w-4" aria-hidden /></a>
+            <a href={SITE.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className={iconCls}><Linkedin className="h-4 w-4" aria-hidden /></a>
             <a href={SITE.socials.twitter} target="_blank" rel="noreferrer" aria-label="X / Twitter — @blisxscript" className={iconCls}><Twitter className="h-4 w-4" aria-hidden /></a>
             <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top" className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-ivory text-obsidian transition hover:bg-white"><ArrowUp className="h-4 w-4" aria-hidden /></button>
           </div>
