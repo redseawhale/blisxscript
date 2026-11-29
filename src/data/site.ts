@@ -9,8 +9,9 @@ export const SITE = {
   // client addressed here. No message is claimed as "sent" until a
   // real submission service is connected.
   contactEmail: "blisxscript@gmail.com",
-  whatsapp: "https://wa.me/2348140891790",
-  whatsappDisplay: "+234 814 089 1790",
+  // Base64-encoded WhatsApp digits so the number never appears in plain
+  // text on the page or in static HTML attributes.
+  whatsappEncoded: "MjM0ODE0MDg5MTc5MA==",
   // Every social handle is @blisxscript
   socials: {
     instagram: "https://instagram.com/blisxscript",
@@ -20,3 +21,9 @@ export const SITE = {
     twitter: "https://x.com/blisxscript",
   },
 } as const;
+
+export function openWhatsApp() {
+  if (typeof window === "undefined") return;
+  const digits = window.atob(SITE.whatsappEncoded);
+  window.open(`https://wa.me/${digits}`, "_blank", "noopener,noreferrer");
+}

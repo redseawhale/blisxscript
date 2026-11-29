@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { ArrowUp, Github, Instagram, Linkedin, Twitter } from "lucide-react";
 import { TikTokIcon, WhatsAppIcon } from "@/components/ui/SocialIcons";
-import { SITE } from "@/data/site";
+import { SITE, openWhatsApp } from "@/data/site";
 
 const iconCls =
   "inline-flex h-10 w-10 items-center justify-center rounded-full border border-lineDark text-silver transition hover:border-stone hover:text-ivory";
@@ -23,7 +23,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a href={SITE.socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram — @blisxscript" className={iconCls}><Instagram className="h-4 w-4" aria-hidden /></a>
             <a href={SITE.socials.tiktok} target="_blank" rel="noreferrer" aria-label="TikTok — @blisxscript" className={iconCls}><TikTokIcon className="h-4 w-4" /></a>
-            <a href={SITE.whatsapp} target="_blank" rel="noreferrer" aria-label={`WhatsApp — ${SITE.whatsappDisplay}`} className={iconCls}><WhatsAppIcon className="h-4 w-4" /></a>
+            <button type="button" onClick={openWhatsApp} aria-label="Message on WhatsApp" className={iconCls}><WhatsAppIcon className="h-4 w-4" /></button>
             <a href={SITE.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub — @blisxscript" className={iconCls}><Github className="h-4 w-4" aria-hidden /></a>
             <a href={SITE.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn — @blisxscript" className={iconCls}><Linkedin className="h-4 w-4" aria-hidden /></a>
             <a href={SITE.socials.twitter} target="_blank" rel="noreferrer" aria-label="X / Twitter — @blisxscript" className={iconCls}><Twitter className="h-4 w-4" aria-hidden /></a>

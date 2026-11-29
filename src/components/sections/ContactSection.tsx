@@ -4,7 +4,7 @@ import { Send, Loader2, CheckCircle2, AlertCircle, Mail, Instagram } from "lucid
 import { TikTokIcon, WhatsAppIcon } from "@/components/ui/SocialIcons";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
-import { SITE } from "@/data/site";
+import { SITE, openWhatsApp } from "@/data/site";
 
 type Status = "idle" | "loading" | "done" | "error";
 const inputCls = "w-full rounded-xl border border-lineDark bg-charcoal px-4 py-3.5 text-sm text-ivory placeholder:text-silver/60 outline-none transition focus:border-stone";
@@ -47,14 +47,17 @@ export function ContactSection() {
             <Reveal>
               <h2 className="font-serif text-5xl leading-[1.02] tracking-tight text-ivory sm:text-6xl lg:text-7xl">Let&apos;s build something meaningful.</h2>
               <p className="mt-6 max-w-md leading-relaxed text-silver">Have an idea, a project or a problem that needs a digital solution? Let&apos;s talk.</p>
-              <div className="mt-8 space-y-3">
+              <div className="mt-8 flex flex-col items-start gap-3">
                 <a href={`mailto:${SITE.contactEmail}`} className="inline-flex items-center gap-3 text-ivory underline-offset-4 hover:underline">
                   <Mail className="h-4 w-4" aria-hidden /> {SITE.contactEmail}
                 </a>
-                <br />
-                <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 text-ivory underline-offset-4 hover:underline">
-                  <WhatsAppIcon className="h-4 w-4" /> WhatsApp — {SITE.whatsappDisplay}
-                </a>
+                <button
+                  type="button"
+                  onClick={openWhatsApp}
+                  className="inline-flex items-center gap-3 text-ivory underline-offset-4 hover:underline"
+                >
+                  <WhatsAppIcon className="h-4 w-4" /> Message on WhatsApp
+                </button>
               </div>
               <div className="mt-8 flex items-center gap-3">
                 <a href={SITE.socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram — @blisxscript" className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-lineDark text-silver transition hover:border-stone hover:text-ivory"><Instagram className="h-4 w-4" aria-hidden /></a>
